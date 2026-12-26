@@ -21,8 +21,8 @@ setup_deb_based() {
   msg_info "Setting up Grafana Repository"
   setup_deb822_repo \
     "grafana" \
-    "https://apt.grafana.com/gpg.key" \
-    "https://apt.grafana.com" \
+    "https://gist.githubusercontent.com/COOLIRON2311/9e83c1ebe328bbfcd6d01df193bc23c5/raw/grafana.key" \
+    "https://mirror.yandex.ru/mirrors/packages.grafana.com/oss/deb" \
     "stable" \
     "main"
   msg_ok "Grafana Repository setup sucessfully"
